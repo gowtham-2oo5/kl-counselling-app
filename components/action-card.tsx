@@ -1,7 +1,7 @@
 import { StyleSheet, TouchableOpacity, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { ThemedText } from '@/components/themed-text';
-import { Colors, Spacing, FontSizes } from '@/constants/theme';
+import { Colors, Spacing, FontSizes, FontWeights } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
 interface ActionCardProps {
@@ -29,7 +29,7 @@ export function ActionCard({
       style={[
         styles.card, 
         isPrimary 
-          ? { backgroundColor: colors.primary }
+          ? { backgroundColor: colors.primaryDeep }
           : { backgroundColor: colors.surface, borderColor: colors.border, borderWidth: 1 }
       ]}
       onPress={onPress}

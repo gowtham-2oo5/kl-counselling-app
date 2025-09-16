@@ -8,15 +8,20 @@ const { width } = Dimensions.get("window");
 
 // Calming, therapeutic colors
 const primaryColor = "#6B9080"; // Sage green - calming, therapeutic
+const primaryDeep = "#5A7C6A"; // Deeper sage for important CTAs
 const secondaryColor = "#A4C3B2"; // Soft mint - gentle accent
+const warmAccent = "#E8B4A0"; // Warm peach for achievements/celebration
 
 export const Colors = {
   light: {
     primary: primaryColor,
+    primaryDeep: primaryDeep,
     secondary: secondaryColor,
-    error: "#D67B7B",
+    warmAccent: warmAccent,
+    error: "#C97064", // Softer, more therapeutic red
     success: "#8FBC8F",
     warning: "#E6B85C",
+    celebration: warmAccent, // For achievements and positive moments
 
     text: "#2D3748",
     textSecondary: "#4A5568",
@@ -34,10 +39,13 @@ export const Colors = {
   },
   dark: {
     primary: "#8FBC8F",
+    primaryDeep: "#7AA87A",
     secondary: "#B8D4C2",
-    error: "#E89B9B",
+    warmAccent: "#E8B4A0",
+    error: "#D4857A", // Softer error for dark mode
     success: "#A4D4A4",
     warning: "#F0C674",
+    celebration: "#E8B4A0",
 
     text: "#F7FAFC",
     textSecondary: "#E2E8F0",
@@ -60,7 +68,7 @@ export const Screen = {
   isTablet: width >= 768,
 };
 
-// Simple typography
+// Enhanced typography with better weights
 export const FontSizes = {
   xs: 12,
   sm: 14,
@@ -72,13 +80,29 @@ export const FontSizes = {
   "4xl": 32,
 };
 
-// Simple spacing
+export const FontWeights = {
+  light: '300',
+  normal: '400',
+  medium: '500',
+  semibold: '600',
+  bold: '700',
+};
+
+// Enhanced spacing with micro-spacing for fine-tuned layouts
 export const Spacing = {
   xs: 4,
   sm: 8,
   md: 16,
   lg: 24,
   xl: 32,
+  xxl: 40, // For major section breaks
+};
+
+// Therapeutic spacing - based on psychological comfort zones
+export const TherapeuticSpacing = {
+  breathingRoom: 20, // Comfortable white space
+  focusArea: 12, // Around important content
+  gentleGap: 6, // Between related elements
 };
 
 // Simple common styles

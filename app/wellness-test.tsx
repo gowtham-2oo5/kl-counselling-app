@@ -10,7 +10,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useState, useRef, useEffect } from "react";
 import { ThemedText } from "@/components/themed-text";
 import { SafeAreaWrapper } from "@/components/safe-area-wrapper";
-import { Colors, Spacing, FontSizes } from "@/constants/theme";
+import { Colors, Spacing, FontSizes, FontWeights, TherapeuticSpacing } from "@/constants/theme";
 import { useColorScheme } from "@/hooks/use-color-scheme";
 
 const testQuestions = {
@@ -195,7 +195,7 @@ export default function WellnessTest() {
     if (score < 25)
       return {
         level: "Excellent",
-        color: colors.success,
+        color: colors.celebration,
         message: "You're doing great! 🌟 Keep up the positive habits.",
         emoji: "😊",
         recommendation: "Continue your current wellness routine",
